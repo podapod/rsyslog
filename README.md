@@ -1,5 +1,5 @@
-[aguslr/docker-rsyslog][1]
-==========================
+[podapod/rsyslog][1]
+====================
 
 [![docker-pulls](https://img.shields.io/docker/pulls/aguslr/rsyslog)](https://hub.docker.com/r/aguslr/rsyslog) [![image-size](https://img.shields.io/docker/image-size/aguslr/rsyslog/latest)](https://hub.docker.com/r/aguslr/rsyslog)
 
@@ -31,13 +31,13 @@ Instead of pulling the image from a remote repository, you can build it locally:
 
 1. Clone the repository:
 
-       git clone https://github.com/aguslr/docker-rsyslog.git
+       git clone https://github.com/podapod/rsyslog.git
 
 2. Change into the newly created directory and use `docker-compose` to build and
    launch the container:
 
-       cd docker-rsyslog && docker-compose up --build -d
+       cd rsyslog && docker-compose up --build -d
 
 
-[1]: https://github.com/aguslr/docker-rsyslog
+[1]: https://github.com/podapod/rsyslog
 [2]: https://www.rsyslog.com/
